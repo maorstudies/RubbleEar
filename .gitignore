@@ -1,3 +1,5 @@
+# RubbleEar .gitignore
+
 # Python
 __pycache__/
 *.py[cod]
