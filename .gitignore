@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Large audio and model files (keep metadata, not raw bulk audio)
+data/generated/**/*.wav
+data/noise/**/*.wav
+data/real_test/**/*.wav
+*.flac
+*.mp3
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
