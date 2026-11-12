@@ -1,0 +1,16 @@
+torch
+torchaudio
+transformers
+diffusers
+accelerate
+datasets
+librosa
+soundfile
+scipy
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tqdm
+jupyter
