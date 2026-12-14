@@ -1,0 +1,6 @@
+class,test,train,val
+breathing,150,700,150
+coughing,150,700,150
+knocking,150,700,150
+noise_only,150,700,150
+voice,150,700,150
