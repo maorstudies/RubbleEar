@@ -1,0 +1,5 @@
+set,clips,macro_F1 (5 classes),accuracy (5 classes),recall sign-of-life,precision sign-of-life,miss rate,false-alarm rate
+val,750,0.618,0.624,0.902,0.915,0.098,0.333
+test (all),750,0.552,0.543,0.962,0.876,0.038,0.547
+test - seen noise,306,0.574,0.585,0.957,0.897,0.043,0.538
+test - unseen noise,444,0.534,0.514,0.965,0.861,0.035,0.551
